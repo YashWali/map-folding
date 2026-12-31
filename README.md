@@ -1,6 +1,7 @@
 # Maps that never fold flat: code, proofs and results
 
 This goes with the paper "Maps that never fold flat: a family for every even width, and counts for small maps" by Yash Wali.
+Paper: https://doi.org/10.5281/zenodo.25830750
 
 A map here is a grid of squares with every crease marked mountain or valley. The code decides whether a marked map folds flat,
 counts the ones that do, and checks each answer. The Lean files prove that the family in the paper never folds and that every
