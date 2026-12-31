@@ -1,0 +1,8 @@
+name = "mapfold"
+defaultTargets = ["MapFold"]
+
+# precompileModules: the 2 x n count checks (phase 3, TwoRow*.lean) run compiled code inside
+# `native_decide`; with precompiled modules they run natively instead of in the IR interpreter.
+[[lean_lib]]
+name = "MapFold"
+precompileModules = true
